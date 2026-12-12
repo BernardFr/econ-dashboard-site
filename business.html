@@ -1,0 +1,1439 @@
+<!doctype html>
+<!--
+  One page per actor. Edit freely; publish.py fills in these placeholders:
+    actor_name, updated, nav, summary, table, content_blocks, baseline_window, bold_threshold, indicator_descriptions, chart_dialog, footer
+    The table's column-header tooltips come from column_help.toml.
+  A literal dollar sign must be written as two dollar signs.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business | Economic Indicators</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="tooltips.js" defer></script>
+</head>
+<body>
+  <nav><a href='index.html'>Home</a><a href='consumer.html'>Consumer</a><a href='business.html' aria-current='page'>Business</a><a href='country.html'>Country</a><a href='financial.html'>Financial sector</a><a href='housing.html'>Housing</a><a href='commodities.html'>Commodities</a><a href='ai.html'>AI Adoption Trends</a><a href='history.html'>History</a><a href='presidents.html'>Presidents</a><a href='score/index.html' class='site-switch'>Consumer Score</a></nav>
+  <main>
+    <h1>Business</h1>
+    <p class="updated">Updated Dec 11, 2026 at 16:54 PST</p>
+      <p>Each indicator compares its most recently available value to that of the baseline period, Oct 2023–Oct 2024. Values are computed monthly.<br/>
+      On a case by case basis, some indicators may have additional adjustments: e.g. 3-month averaging for highly variable series, or normalization by inflation.</p>
+    <section class="summary">
+      <h2>Summary</h2>
+      <ul><li>Improving: 7</li><li>Worsening: 11</li><li>Neutral: 2</li></ul>
+    </section>
+
+    <p class="hint">Hover over or tap a dotted-underlined column header for its description.
+      Click an indicator to see its chart since the start of the baseline period, with a blue line at its end.</p>
+
+    <table><thead><tr><th><button type='button' class='info' popovertarget='col-help-0' style='anchor-name: --col-help-0'>Indicator</button><div id='col-help-0' class='tip' popover role='tooltip' style='position-anchor: --col-help-0'>The economic series being tracked. Its definition and any adjustments are described below the table.</div></th><th><button type='button' class='info' popovertarget='col-help-1' style='anchor-name: --col-help-1'>Baseline Value</button><div id='col-help-1' class='tip' popover role='tooltip' style='position-anchor: --col-help-1'>The indicator's average over the baseline period, Oct 2023–Oct 2024, after any adjustments.</div></th><th><button type='button' class='info' popovertarget='col-help-2' style='anchor-name: --col-help-2'>Current Value</button><div id='col-help-2' class='tip' popover role='tooltip' style='position-anchor: --col-help-2'>The indicator's average over the most recent months, after the same adjustments. When a series has no data yet for those months, its latest available value is used.</div></th><th><button type='button' class='info' popovertarget='col-help-3' style='anchor-name: --col-help-3'>Data Unit</button><div id='col-help-3' class='tip' popover role='tooltip' style='position-anchor: --col-help-3'>The unit the series is published in by its source, for example billions of dollars or an index level.</div></th><th><button type='button' class='info' popovertarget='col-help-4' style='anchor-name: --col-help-4'>Delta</button><div id='col-help-4' class='tip' popover role='tooltip' style='position-anchor: --col-help-4'>How far the indicator has moved from the baseline value to the current value.<br><br>Shaded <span class="swatch improved">green</span> when the indicator moved in its good direction and <span class="swatch worsened">red</span> when it moved the other way; neutral indicators and unchanged values are not shaded.<br><br>Bold when larger than 10 (in either direction) and measured in % or % pts, to flag the biggest moves.</div></th><th><button type='button' class='info' popovertarget='col-help-5' style='anchor-name: --col-help-5'>Unit - Delta</button><div id='col-help-5' class='tip' popover role='tooltip' style='position-anchor: --col-help-5'>How the Delta is measured: <strong>%</strong> is a percent change, used for levels, prices and indexes; <strong>% pts</strong> (percentage points) is a simple difference, used for series that are already rates, such as an unemployment rate; <strong>&Delta;</strong> is a simple difference in the series' own units, used for index readings where a percent change would mislead.</div></th><th><button type='button' class='info' popovertarget='col-help-6' style='anchor-name: --col-help-6'>Improves when</button><div id='col-help-6' class='tip' popover role='tooltip' style='position-anchor: --col-help-6'>Which way is good news: <strong>rising</strong> means a rise is an improvement, <strong>falling</strong> means a fall is an improvement, and <strong>neutral</strong> means the move is shown but not judged.</div></th></tr></thead><tbody>
+<tr><td><a class='chart-link' href='charts/core_capital_goods_orders.svg'>Core capital goods new orders</a></td><td class='num'>85,512.99</td><td class='num'>88,185.00</td><td>Millions of Dollars</td><td class='num' style='background: #C6EFCE'>3.12</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/manufacturing_new_orders.svg'>Manufacturing new orders, total</a></td><td class='num'>681,349.90</td><td class='num'>677,247.00</td><td>Millions of Dollars</td><td class='num' style='background: #FFC7CE'>-0.60</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/inventories_to_sales.svg'>Inventories-to-sales ratio</a></td><td class='num'>1.45</td><td class='num'>1.35</td><td>ratio</td><td class='num' style='background: #C6EFCE'>-0.11</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/industrial_production.svg'>Industrial production</a></td><td class='num'>100.38</td><td class='num'>103.41</td><td>Index - Index 2017=100</td><td class='num' style='background: #C6EFCE'>3.01</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/capacity_utilization.svg'>Capacity utilization</a></td><td class='num'>76.52</td><td class='num'>76.48</td><td>%</td><td class='num' style='background: #FFC7CE'>-0.04</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/employment_cost_index.svg'>Employment Cost Index: Wages &amp; Salaries</a></td><td class='num'>167.52</td><td class='num'>180.40</td><td>index - Dec 2005=100</td><td class='num' style='background: #FFC7CE'>7.69</td><td>%</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/job_openings_rate.svg'>Job openings rate (Nonfarm)</a></td><td class='num'>4.89</td><td class='num'>4.40</td><td>rate</td><td class='num' style='background: #C6EFCE'>-0.49</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/hires_rate.svg'>Hiring rate (Nonfarm)</a></td><td class='num'>3.50</td><td class='num'>3.30</td><td>rate</td><td class='num' style='background: #FFC7CE'>-0.21</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/quits_rate.svg'>Quits rate (Nonfarm)</a></td><td class='num'>2.16</td><td class='num'>1.97</td><td>rate</td><td class='num' style='background: #C6EFCE'>-0.19</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/layoffs_total_nonfarm.svg'>Layoffs &amp; discharges: Total Nonfarm</a></td><td class='num'>1.04</td><td class='num'>1.07</td><td>rate</td><td class='num' style='background: #FFC7CE'>0.03</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/business_applications.svg'>Business applications (EINs)</a></td><td class='num'>443,195.21</td><td class='num'>534,136.00</td><td>count</td><td class='num' style='background: #C6EFCE; font-weight: bold'>20.52</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/diesel_price.svg'>Diesel price</a></td><td class='num'>3.91</td><td class='num'>6.22</td><td>USD per gallon</td><td class='num' style='background: #FFC7CE; font-weight: bold'>59.02</td><td>%</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/wti_crude.svg'>WTI crude oil</a></td><td class='num'>79.16</td><td class='num'>90.83</td><td>USD per barrel</td><td class='num' style='background: #FFC7CE; font-weight: bold'>14.73</td><td>%</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/copper.svg'>Global price of Copper</a></td><td class='num'>8,855.11</td><td class='num'>14,115.71</td><td>U.S. Dollars per Metric Ton</td><td class='num' style='background: #C6EFCE; font-weight: bold'>59.41</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ppi_intermediate_unprocessed.svg'>PPI unprocessed goods for intermediate demand</a></td><td class='num'>-8.54</td><td class='num'>14.59</td><td>Index 1982=100, seasonally adjusted</td><td class='num' style='background: #FFC7CE; font-weight: bold'>23.12</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/ppi_intermediate_processed.svg'>PPI processed goods for intermediate demand</a></td><td class='num'>-2.11</td><td class='num'>12.56</td><td>Index 1982=100, seasonally adjusted</td><td class='num' style='background: #FFC7CE; font-weight: bold'>14.68</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/ppi_final_demand.svg'>PPI final demand</a></td><td class='num'>1.85</td><td class='num'>5.81</td><td>Index Nov 2009=100, seasonally adjusted</td><td class='num' style='background: #FFC7CE'>3.96</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/10yr_treasury_yield.svg'>10-Year Treasury Yield Averaged Daily</a></td><td class='num'>4.24</td><td class='num'>5.06</td><td>Percent</td><td class='num' style='background: #FFC7CE'>0.82</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/ci_loans.svg'>Commercial &amp; industrial loans</a></td><td class='num'>2,761.54</td><td class='num'>2,944.66</td><td>USD Billions, Seasonally Adjusted</td><td class='num'>6.63</td><td>%</td><td>neutral</td></tr>
+<tr><td><a class='chart-link' href='charts/corporate_debt.svg'>Nonfinancial corporate debt</a></td><td class='num'>14,397,511.80</td><td class='num'>15,698,562.00</td><td>USD Millions, Seasonally Adjusted Annual Rate</td><td class='num'>9.04</td><td>%</td><td>neutral</td></tr>
+</tbody></table>
+
+    <section class='content-block'><h3>Producer Price Index</h3><figure class='chart'><svg role='img' aria-label='Producer prices, upstream to final demand' xmlns:xlink="http://www.w3.org/1999/xlink" width="560.828125pt" height="319.223653pt" viewBox="0 0 560.828125 319.223653" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 319.223653 
+L 560.828125 319.223653 
+L 560.828125 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 44.228125 48.86883 
+L 546.428125 48.86883 
+" clip-path="url(#p2db40839f4)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 44.228125 57.237132 
+L 59.294125 57.237132 
+" clip-path="url(#p2db40839f4)" style="fill: none; stroke: #2a78d6; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 44.228125 73.973736 
+L 59.294125 73.973736 
+" clip-path="url(#p2db40839f4)" style="fill: none; stroke: #eb6834; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 44.228125 90.71034 
+L 59.294125 90.71034 
+" clip-path="url(#p2db40839f4)" style="fill: none; stroke: #1baf7a; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 44.228125 99.078642 
+L 546.428125 99.078642 
+" clip-path="url(#p2db40839f4)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #52514e" x="44.228125" y="21.963477" transform="rotate(-0 44.228125 21.963477)">12-month % change, 3-month average</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="66.827125" y="43.198282" transform="rotate(-0 66.827125 43.198282)">Indicator</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="486.164125" y="43.198282" transform="rotate(-0 486.164125 43.198282)">Baseline</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="546.428125" y="43.198282" transform="rotate(-0 546.428125 43.198282)">Current</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="66.827125" y="59.934496" transform="rotate(-0 66.827125 59.934496)">Unprocessed goods (WPSID62)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="486.164125" y="59.934886" transform="rotate(-0 486.164125 59.934886)">-8.5%</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_2">
+     <path d="M 519.953125 64.602855 
+L 546.428125 64.602855 
+Q 548.928125 64.602855 548.928125 62.102855 
+L 548.928125 52.37141 
+Q 548.928125 49.87141 546.428125 49.87141 
+L 519.953125 49.87141 
+Q 517.453125 49.87141 517.453125 52.37141 
+L 517.453125 62.102855 
+Q 517.453125 64.602855 519.953125 64.602855 
+z
+" style="fill: #ffc7ce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="546.428125" y="59.934886" transform="rotate(-0 546.428125 59.934886)">14.6%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="66.827125" y="76.671099" transform="rotate(-0 66.827125 76.671099)">Processed goods (WPSID61)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="486.164125" y="76.67149" transform="rotate(-0 486.164125 76.67149)">-2.1%</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_3">
+     <path d="M 520.017187 81.339459 
+L 546.428125 81.339459 
+Q 548.928125 81.339459 548.928125 78.839459 
+L 548.928125 69.108013 
+Q 548.928125 66.608013 546.428125 66.608013 
+L 520.017187 66.608013 
+Q 517.517187 66.608013 517.517187 69.108013 
+L 517.517187 78.839459 
+Q 517.517187 81.339459 520.017187 81.339459 
+z
+" style="fill: #ffc7ce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="546.428125" y="76.67149" transform="rotate(-0 546.428125 76.67149)">12.6%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="66.827125" y="93.408094" transform="rotate(-0 66.827125 93.408094)">Final demand (PPIFIS)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="486.164125" y="93.408094" transform="rotate(-0 486.164125 93.408094)">1.9%</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_4">
+     <path d="M 524.314062 98.076062 
+L 546.428125 98.076062 
+Q 548.928125 98.076062 548.928125 95.576062 
+L 548.928125 85.844617 
+Q 548.928125 83.344617 546.428125 83.344617 
+L 524.314062 83.344617 
+Q 521.814062 83.344617 521.814062 85.844617 
+L 521.814062 95.576062 
+Q 521.814062 98.076062 524.314062 98.076062 
+z
+" style="fill: #ffc7ce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="546.428125" y="93.408094" transform="rotate(-0 546.428125 93.408094)">5.8%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 44.228125 291.591427 
+L 546.428125 291.591427 
+L 546.428125 113.765011 
+L 44.228125 113.765011 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 203.947624 291.591427 
+L 203.947624 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #1a5fb4; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_7">
+      <path d="M 44.228125 291.591427 
+L 44.228125 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="44.228125" y="302.654903" transform="rotate(-0 44.228125 302.654903)">Oct 2023</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_9">
+      <path d="M 124.087875 291.591427 
+L 124.087875 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="124.087875" y="302.654903" transform="rotate(-0 124.087875 302.654903)">Apr 2024</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_11">
+      <path d="M 203.947624 291.591427 
+L 203.947624 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="203.947624" y="302.654903" transform="rotate(-0 203.947624 302.654903)">Oct 2024</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_13">
+      <path d="M 283.370982 291.591427 
+L 283.370982 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="283.370982" y="302.654903" transform="rotate(-0 283.370982 302.654903)">Apr 2025</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_15">
+      <path d="M 363.230732 291.591427 
+L 363.230732 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="363.230732" y="302.654903" transform="rotate(-0 363.230732 302.654903)">Oct 2025</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_17">
+      <path d="M 442.65409 291.591427 
+L 442.65409 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="442.65409" y="302.654903" transform="rotate(-0 442.65409 302.654903)">Apr 2026</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_19">
+      <path d="M 522.513839 291.591427 
+L 522.513839 113.765011 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="522.513839" y="302.654903" transform="rotate(-0 522.513839 302.654903)">Oct 2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_21">
+      <path d="M 44.228125 280.488572 
+L 546.428125 280.488572 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="40.728125" y="284.27031" transform="rotate(-0 40.728125 284.27031)">−20%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_23">
+      <path d="M 44.228125 236.413814 
+L 546.428125 236.413814 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_22">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="40.728125" y="240.195552" transform="rotate(-0 40.728125 240.195552)">−10%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_25">
+      <path d="M 44.228125 192.339056 
+L 546.428125 192.339056 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26"/>
+     <g id="text_23">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="40.728125" y="196.120794" transform="rotate(-0 40.728125 196.120794)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_27">
+      <path d="M 44.228125 148.264298 
+L 546.428125 148.264298 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28"/>
+     <g id="text_24">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="40.728125" y="152.046036" transform="rotate(-0 40.728125 152.046036)">10%</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_29">
+    <path d="M 44.228125 283.508408 
+L 57.756279 265.456274 
+L 70.848042 261.241229 
+L 84.376196 259.834743 
+L 97.90435 253.155924 
+L 110.55972 234.840851 
+L 124.087875 221.744093 
+L 137.179637 207.973666 
+L 150.707791 196.065544 
+L 163.799554 187.108305 
+L 177.327708 193.24806 
+L 190.855862 208.411253 
+L 203.947624 216.827798 
+L 217.475779 214.047341 
+L 230.567541 194.750561 
+L 244.095695 175.690974 
+L 257.62385 158.862466 
+L 269.842828 156.29615 
+L 283.370982 168.582395 
+L 296.462744 183.996818 
+L 309.990899 192.738378 
+L 323.082661 193.171913 
+L 336.610815 189.380598 
+L 350.13897 185.184064 
+L 363.230732 186.101625 
+L 376.758886 185.456503 
+L 389.850648 189.010448 
+L 403.378803 188.333726 
+L 416.906957 183.261753 
+L 429.125935 171.039407 
+L 442.65409 148.143611 
+L 455.745852 125.537323 
+L 469.274006 124.114342 
+L 482.365768 134.105628 
+L 495.893923 147.416786 
+L 509.422077 134.260341 
+L 522.513839 121.84803 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #2a78d6; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 44.228125 210.935183 
+L 57.756279 211.032476 
+L 70.848042 209.582256 
+L 84.376196 208.628696 
+L 97.90435 205.031943 
+L 110.55972 203.560385 
+L 124.087875 198.842309 
+L 137.179637 196.66355 
+L 150.707791 194.303896 
+L 163.799554 192.301889 
+L 177.327708 193.359754 
+L 190.855862 197.082974 
+L 203.947624 200.157287 
+L 217.475779 199.108373 
+L 230.567541 195.005077 
+L 244.095695 191.640582 
+L 257.62385 190.347038 
+L 269.842828 189.472014 
+L 283.370982 190.164714 
+L 296.462744 187.918198 
+L 309.990899 186.257841 
+L 323.082661 183.883677 
+L 336.610815 182.765796 
+L 350.13897 180.037685 
+L 363.230732 178.583753 
+L 376.758886 177.075308 
+L 389.850648 177.41417 
+L 403.378803 177.883391 
+L 416.906957 177.38105 
+L 429.125935 172.2983 
+L 442.65409 162.53984 
+L 455.745852 150.32948 
+L 469.274006 144.186922 
+L 482.365768 143.344295 
+L 495.893923 144.405415 
+L 509.422077 140.242372 
+L 522.513839 133.678221 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #eb6834; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 44.228125 185.245713 
+L 57.756279 186.81383 
+L 70.848042 187.943642 
+L 84.376196 188.152584 
+L 97.90435 187.062483 
+L 110.55972 185.691242 
+L 124.087875 183.718296 
+L 137.179637 182.258479 
+L 150.707791 180.810443 
+L 163.799554 180.64301 
+L 177.327708 181.319857 
+L 190.855862 182.526783 
+L 203.947624 181.918004 
+L 217.475779 180.767545 
+L 230.567541 178.865634 
+L 244.095695 177.480002 
+L 257.62385 176.727296 
+L 269.842828 177.136361 
+L 283.370982 179.1765 
+L 296.462744 180.172274 
+L 309.990899 181.239731 
+L 323.082661 180.023613 
+L 336.610815 180.067344 
+L 350.13897 179.16523 
+L 363.230732 179.74193 
+L 376.758886 179.078783 
+L 389.850648 179.01889 
+L 403.378803 178.720668 
+L 416.906957 178.415588 
+L 429.125935 176.66215 
+L 442.65409 172.75907 
+L 455.745852 169.037724 
+L 469.274006 167.1274 
+L 482.365768 168.384025 
+L 495.893923 169.008878 
+L 509.422077 167.963919 
+L 522.513839 165.486073 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #1baf7a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 44.228125 192.339056 
+L 546.428125 192.339056 
+" clip-path="url(#p73626d9a8f)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 44.228125 291.591427 
+L 546.428125 291.591427 
+" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2db40839f4">
+   <rect x="44.228125" y="32.132227" width="502.2" height="66.946415"/>
+  </clipPath>
+  <clipPath id="p73626d9a8f">
+   <rect x="44.228125" y="113.765011" width="502.2" height="177.826415"/>
+  </clipPath>
+ </defs>
+</svg>
+</figure><div class='commentary'><!-- Your commentary here, in Markdown. This line does not appear on the page. -->
+
+<p>The 3 measures of Producer Price Index illustrate how businesses have had to compress their margins. Costs for raw (unprocessed) and intermediate (processed) goods have risen by double digit figures, while prices final goods (sold to their businesss or consumer customers)  have risen by only 5.6%.</p></div></section>
+<section class='content-block'><h3>Job openings, hires, quits and layoffs</h3><figure class='chart'><svg role='img' aria-label='Job openings, hires, quits and layoffs rates, nonfarm, since October 2023' xmlns:xlink="http://www.w3.org/1999/xlink" width="561.290444pt" height="336.965039pt" viewBox="0 0 561.290444 336.965039" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 336.965039 
+L 561.290444 336.965039 
+L 561.290444 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 34.736719 48.869416 
+L 536.936719 48.869416 
+" clip-path="url(#pdb4372fcf4)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 34.736719 57.237718 
+L 49.802719 57.237718 
+" clip-path="url(#pdb4372fcf4)" style="fill: none; stroke: #2a78d6; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 34.736719 73.974322 
+L 49.802719 73.974322 
+" clip-path="url(#pdb4372fcf4)" style="fill: none; stroke: #eb6834; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 34.736719 90.710926 
+L 49.802719 90.710926 
+" clip-path="url(#pdb4372fcf4)" style="fill: none; stroke: #1baf7a; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 34.736719 107.447529 
+L 49.802719 107.447529 
+" clip-path="url(#pdb4372fcf4)" style="fill: none; stroke: #eda100; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 34.736719 115.815831 
+L 536.936719 115.815831 
+" clip-path="url(#pdb4372fcf4)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #52514e" x="34.736719" y="21.964063" transform="rotate(-0 34.736719 21.964063)">% of jobs, 3-month average</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="57.335719" y="43.198868" transform="rotate(-0 57.335719 43.198868)">Indicator</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="476.672719" y="43.198868" transform="rotate(-0 476.672719 43.198868)">Baseline</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="536.936719" y="43.198868" transform="rotate(-0 536.936719 43.198868)">Current</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="57.335719" y="59.935374" transform="rotate(-0 57.335719 59.935374)">Job openings rate (nonfarm) (JTSJOR)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="476.672719" y="59.935472" transform="rotate(-0 476.672719 59.935472)">4.9%</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_2">
+     <path d="M 514.767969 64.603441 
+L 536.936719 64.603441 
+Q 539.436719 64.603441 539.436719 62.103441 
+L 539.436719 52.371996 
+Q 539.436719 49.871996 536.936719 49.871996 
+L 514.767969 49.871996 
+Q 512.267969 49.871996 512.267969 52.371996 
+L 512.267969 62.103441 
+Q 512.267969 64.603441 514.767969 64.603441 
+z
+" style="fill: #c6efce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="536.936719" y="59.935472" transform="rotate(-0 536.936719 59.935472)">4.4%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="57.335719" y="76.672369" transform="rotate(-0 57.335719 76.672369)">Hires rate (nonfarm) (JTSHIR)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="476.672719" y="76.672076" transform="rotate(-0 476.672719 76.672076)">3.5%</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_3">
+     <path d="M 515.033594 81.340045 
+L 536.936719 81.340045 
+Q 539.436719 81.340045 539.436719 78.840045 
+L 539.436719 69.108599 
+Q 539.436719 66.608599 536.936719 66.608599 
+L 515.033594 66.608599 
+Q 512.533594 66.608599 512.533594 69.108599 
+L 512.533594 78.840045 
+Q 512.533594 81.340045 515.033594 81.340045 
+z
+" style="fill: #ffc7ce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="536.936719" y="76.672076" transform="rotate(-0 536.936719 76.672076)">3.3%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="57.335719" y="93.408973" transform="rotate(-0 57.335719 93.408973)">Quits rate (nonfarm) (JTSQUR)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="476.672719" y="93.40868" transform="rotate(-0 476.672719 93.40868)">2.2%</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_4">
+     <path d="M 514.344531 98.076648 
+L 536.936719 98.076648 
+Q 539.436719 98.076648 539.436719 95.576648 
+L 539.436719 85.845203 
+Q 539.436719 83.345203 536.936719 83.345203 
+L 514.344531 83.345203 
+Q 511.844531 83.345203 511.844531 85.845203 
+L 511.844531 95.576648 
+Q 511.844531 98.076648 514.344531 98.076648 
+z
+" style="fill: #c6efce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="536.936719" y="93.40868" transform="rotate(-0 536.936719 93.40868)">2.0%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="57.335719" y="110.145186" transform="rotate(-0 57.335719 110.145186)">Layoffs &amp; discharges rate (nonfarm) (JTSLDR)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="476.672719" y="110.145283" transform="rotate(-0 476.672719 110.145283)">1.0%</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_5">
+     <path d="M 517.474219 114.813252 
+L 536.936719 114.813252 
+Q 539.436719 114.813252 539.436719 112.313252 
+L 539.436719 102.581807 
+Q 539.436719 100.081807 536.936719 100.081807 
+L 517.474219 100.081807 
+Q 514.974219 100.081807 514.974219 102.581807 
+L 514.974219 112.313252 
+Q 514.974219 114.813252 517.474219 114.813252 
+z
+" style="fill: #ffc7ce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="536.936719" y="110.145283" transform="rotate(-0 536.936719 110.145283)">1.1%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 34.736719 309.332813 
+L 536.936719 309.332813 
+L 536.936719 131.506397 
+L 34.736719 131.506397 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 198.951138 309.332813 
+L 198.951138 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #1a5fb4; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_8">
+      <path d="M 34.736719 309.332813 
+L 34.736719 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="34.736719" y="320.396289" transform="rotate(-0 34.736719 320.396289)">Oct 2023</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_10">
+      <path d="M 116.843929 309.332813 
+L 116.843929 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="116.843929" y="320.396289" transform="rotate(-0 116.843929 320.396289)">Apr 2024</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_12">
+      <path d="M 198.951138 309.332813 
+L 198.951138 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="198.951138" y="320.396289" transform="rotate(-0 198.951138 320.396289)">Oct 2024</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_14">
+      <path d="M 280.609675 309.332813 
+L 280.609675 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="280.609675" y="320.396289" transform="rotate(-0 280.609675 320.396289)">Apr 2025</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_16">
+      <path d="M 362.716885 309.332813 
+L 362.716885 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="362.716885" y="320.396289" transform="rotate(-0 362.716885 320.396289)">Oct 2025</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_18">
+      <path d="M 444.375422 309.332813 
+L 444.375422 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_22">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="444.375422" y="320.396289" transform="rotate(-0 444.375422 320.396289)">Apr 2026</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_20">
+      <path d="M 526.482631 309.332813 
+L 526.482631 131.506397 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_23">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="526.482631" y="320.396289" transform="rotate(-0 526.482631 320.396289)">Oct 2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_22">
+      <path d="M 34.736719 301.249794 
+L 536.936719 301.249794 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+     <g id="text_24">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="31.236719" y="305.031532" transform="rotate(-0 31.236719 305.031532)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_24">
+      <path d="M 34.736719 271.677773 
+L 536.936719 271.677773 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_25"/>
+     <g id="text_25">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="31.236719" y="275.459512" transform="rotate(-0 31.236719 275.459512)">1%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_26">
+      <path d="M 34.736719 242.105753 
+L 536.936719 242.105753 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+     <g id="text_26">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="31.236719" y="245.887491" transform="rotate(-0 31.236719 245.887491)">2%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_28">
+      <path d="M 34.736719 212.533733 
+L 536.936719 212.533733 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+     <g id="text_27">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="31.236719" y="216.315471" transform="rotate(-0 31.236719 216.315471)">3%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_30">
+      <path d="M 34.736719 182.961713 
+L 536.936719 182.961713 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31"/>
+     <g id="text_28">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="31.236719" y="186.743451" transform="rotate(-0 31.236719 186.743451)">4%</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_32">
+      <path d="M 34.736719 153.389692 
+L 536.936719 153.389692 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33"/>
+     <g id="text_29">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="31.236719" y="157.171431" transform="rotate(-0 31.236719 157.171431)">5%</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_34">
+    <path d="M 34.736719 139.589416 
+L 48.64559 143.532352 
+L 62.105789 147.475288 
+L 76.01466 148.461022 
+L 89.923532 149.446756 
+L 102.935057 151.418224 
+L 116.843929 156.346894 
+L 130.304127 160.28983 
+L 144.212999 165.2185 
+L 157.673197 166.204234 
+L 171.582069 167.189969 
+L 185.49094 170.147171 
+L 198.951138 170.147171 
+L 212.86001 170.147171 
+L 226.320208 168.175703 
+L 240.22908 168.175703 
+L 254.137952 170.147171 
+L 266.700803 172.118639 
+L 280.609675 174.090107 
+L 294.069873 174.090107 
+L 307.978745 173.104373 
+L 321.438943 173.104373 
+L 335.347815 175.075841 
+L 349.256687 175.075841 
+L 362.716885 175.075841 
+L 376.625757 176.061575 
+L 390.085955 179.018777 
+L 403.994826 178.033043 
+L 417.903698 177.047309 
+L 430.46655 175.075841 
+L 444.375422 173.104373 
+L 457.83562 170.147171 
+L 471.744491 169.161437 
+L 485.20469 171.132905 
+L 499.113561 173.104373 
+L 513.022433 171.132905 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #2a78d6; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 34.736719 191.833319 
+L 48.64559 193.804787 
+L 62.105789 194.790521 
+L 76.01466 195.776255 
+L 89.923532 194.790521 
+L 102.935057 195.776255 
+L 116.843929 196.761989 
+L 130.304127 197.747723 
+L 144.212999 199.719191 
+L 157.673197 200.704925 
+L 171.582069 202.676393 
+L 185.49094 201.690659 
+L 198.951138 202.676393 
+L 212.86001 202.676393 
+L 226.320208 203.662127 
+L 240.22908 203.662127 
+L 254.137952 203.662127 
+L 266.700803 202.676393 
+L 280.609675 201.690659 
+L 294.069873 200.704925 
+L 307.978745 200.704925 
+L 321.438943 201.690659 
+L 335.347815 203.662127 
+L 349.256687 204.647861 
+L 362.716885 204.647861 
+L 376.625757 204.647861 
+L 390.085955 204.647861 
+L 403.994826 203.662127 
+L 417.903698 204.647861 
+L 430.46655 202.676393 
+L 444.375422 203.662127 
+L 457.83562 201.690659 
+L 471.744491 202.676393 
+L 485.20469 203.662127 
+L 499.113561 203.662127 
+L 513.022433 203.662127 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #eb6834; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 34.736719 233.234147 
+L 48.64559 233.234147 
+L 62.105789 234.219881 
+L 76.01466 236.191349 
+L 89.923532 237.177083 
+L 102.935057 238.162817 
+L 116.843929 237.177083 
+L 130.304127 238.162817 
+L 144.212999 238.162817 
+L 157.673197 239.148551 
+L 171.582069 239.148551 
+L 185.49094 240.134285 
+L 198.951138 241.120019 
+L 212.86001 243.091487 
+L 226.320208 244.077221 
+L 240.22908 244.077221 
+L 254.137952 243.091487 
+L 266.700803 240.134285 
+L 280.609675 240.134285 
+L 294.069873 239.148551 
+L 307.978745 240.134285 
+L 321.438943 240.134285 
+L 335.347815 241.120019 
+L 349.256687 243.091487 
+L 362.716885 244.077221 
+L 376.625757 244.077221 
+L 390.085955 243.091487 
+L 403.994826 242.105753 
+L 417.903698 243.091487 
+L 430.46655 243.091487 
+L 444.375422 244.077221 
+L 457.83562 243.091487 
+L 471.744491 243.091487 
+L 485.20469 243.091487 
+L 499.113561 244.077221 
+L 513.022433 243.091487 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #1baf7a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 34.736719 270.692039 
+L 48.64559 271.677773 
+L 62.105789 270.692039 
+L 76.01466 270.692039 
+L 89.923532 269.706305 
+L 102.935057 270.692039 
+L 116.843929 270.692039 
+L 130.304127 270.692039 
+L 144.212999 271.677773 
+L 157.673197 270.692039 
+L 171.582069 270.692039 
+L 185.49094 268.720571 
+L 198.951138 269.706305 
+L 212.86001 268.720571 
+L 226.320208 268.720571 
+L 240.22908 267.734837 
+L 254.137952 267.734837 
+L 266.700803 268.720571 
+L 280.609675 268.720571 
+L 294.069873 269.706305 
+L 307.978745 267.734837 
+L 321.438943 267.734837 
+L 335.347815 266.749103 
+L 349.256687 267.734837 
+L 362.716885 266.749103 
+L 376.625757 268.720571 
+L 390.085955 268.720571 
+L 403.994826 270.692039 
+L 417.903698 269.706305 
+L 430.46655 268.720571 
+L 444.375422 268.720571 
+L 457.83562 268.720571 
+L 471.744491 269.706305 
+L 485.20469 268.720571 
+L 499.113561 268.720571 
+L 513.022433 269.706305 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #eda100; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 34.736719 301.249794 
+L 536.936719 301.249794 
+" clip-path="url(#p695da29f39)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 34.736719 309.332813 
+L 536.936719 309.332813 
+" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdb4372fcf4">
+   <rect x="34.736719" y="32.132813" width="502.2" height="83.683019"/>
+  </clipPath>
+  <clipPath id="p695da29f39">
+   <rect x="34.736719" y="131.506397" width="502.2" height="177.826415"/>
+  </clipPath>
+ </defs>
+</svg>
+</figure><div class='commentary'><!-- Your commentary here, in Markdown. This line does not appear on the page. -->
+
+<p>Despite all the turmoil of the tariffs, the war in Iran, the big beautiful bill, etc. core employment indicators have remained stable</p></div></section>
+<section class='content-block'><h3>Labor Costs and Job Openings</h3><figure class='chart'><svg role='img' aria-label='Labor Costs and Job Openings' xmlns:xlink="http://www.w3.org/1999/xlink" width="567.109975pt" height="346.413259pt" viewBox="0 0 567.109975 346.413259" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 346.413259 
+L 567.109975 346.413259 
+L 567.109975 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 40.55625 59.005033 
+L 542.75625 59.005033 
+" clip-path="url(#p76717f863e)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 40.55625 66.608233 
+L 55.62225 66.608233 
+" clip-path="url(#p76717f863e)" style="fill: none; stroke: #2a78d6; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 40.55625 81.814633 
+L 55.62225 81.814633 
+" clip-path="url(#p76717f863e)" style="fill: none; stroke: #eb6834; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 40.55625 89.417833 
+L 542.75625 89.417833 
+" clip-path="url(#p76717f863e)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; fill: #52514e" transform="translate(40.55625 22.446875)">Employment Cost Index: 12-month % change, quarterly</text>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; fill: #52514e" transform="translate(40.55625 33.146484)">Job openings: % of jobs, 3-month average</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="63.15525" y="54.099587" transform="rotate(-0 63.15525 54.099587)">Indicator</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="482.49225" y="54.099587" transform="rotate(-0 482.49225 54.099587)">Baseline</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="542.75625" y="54.099587" transform="rotate(-0 542.75625 54.099587)">Current</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="63.15525" y="69.305596" transform="rotate(-0 63.15525 69.305596)">Wage growth: Employment Cost Index, wages &amp; salaries (ECIWAG)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="482.49225" y="69.305987" transform="rotate(-0 482.49225 69.305987)">4.0%</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_2">
+     <path d="M 522.073438 73.973955 
+L 542.75625 73.973955 
+Q 545.25625 73.973955 545.25625 71.473955 
+L 545.25625 61.74251 
+Q 545.25625 59.24251 542.75625 59.24251 
+L 522.073438 59.24251 
+Q 519.573438 59.24251 519.573438 61.74251 
+L 519.573438 71.473955 
+Q 519.573438 73.973955 522.073438 73.973955 
+z
+" style="fill: #c6efce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="542.75625" y="69.305987" transform="rotate(-0 542.75625 69.305987)">3.1%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="63.15525" y="84.512289" transform="rotate(-0 63.15525 84.512289)">Job openings rate (nonfarm) (JTSJOR)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="482.49225" y="84.512387" transform="rotate(-0 482.49225 84.512387)">4.9%</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_3">
+     <path d="M 520.5875 89.180355 
+L 542.75625 89.180355 
+Q 545.25625 89.180355 545.25625 86.680355 
+L 545.25625 76.94891 
+Q 545.25625 74.44891 542.75625 74.44891 
+L 520.5875 74.44891 
+Q 518.0875 74.44891 518.0875 76.94891 
+L 518.0875 86.680355 
+Q 518.0875 89.180355 520.5875 89.180355 
+z
+" style="fill: #c6efce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="542.75625" y="84.512387" transform="rotate(-0 542.75625 84.512387)">4.4%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 40.55625 204.099433 
+L 542.75625 204.099433 
+L 542.75625 109.059433 
+L 40.55625 109.059433 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 204.77067 204.099433 
+L 204.77067 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #1a5fb4; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_6">
+      <path d="M 40.55625 204.099433 
+L 40.55625 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_8">
+      <path d="M 122.66346 204.099433 
+L 122.66346 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_10">
+      <path d="M 204.77067 204.099433 
+L 204.77067 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_12">
+      <path d="M 286.429206 204.099433 
+L 286.429206 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_14">
+      <path d="M 368.536416 204.099433 
+L 368.536416 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_16">
+      <path d="M 450.194953 204.099433 
+L 450.194953 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_18">
+      <path d="M 532.302163 204.099433 
+L 532.302163 109.059433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_20">
+      <path d="M 40.55625 172.175393 
+L 542.75625 172.175393 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="37.05625" y="175.957131" transform="rotate(-0 37.05625 175.957131)">3.5%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_22">
+      <path d="M 40.55625 136.091891 
+L 542.75625 136.091891 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="37.05625" y="139.873629" transform="rotate(-0 37.05625 139.873629)">4.0%</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <path d="M 40.55625 113.379433 
+L 81.834192 116.895649 
+L 122.66346 133.583292 
+L 163.492728 154.355285 
+L 204.77067 156.98696 
+L 246.048611 181.59792 
+L 286.429206 167.998663 
+L 327.258475 166.343068 
+L 368.536416 182.101001 
+L 409.814358 185.407411 
+L 450.194953 198.275189 
+L 491.024221 199.779433 
+" clip-path="url(#pca16607264)" style="fill: none; stroke: #2a78d6; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 40.55625 204.099433 
+L 542.75625 204.099433 
+" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #52514e" x="40.55625" y="103.059433" transform="rotate(-0 40.55625 103.059433)">Wage growth: Employment Cost Index, wages &amp; salaries (ECIWAG)</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 40.55625 318.781033 
+L 542.75625 318.781033 
+L 542.75625 223.741033 
+L 40.55625 223.741033 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 204.77067 318.781033 
+L 204.77067 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #1a5fb4; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_26">
+      <path d="M 40.55625 318.781033 
+L 40.55625 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="40.55625" y="329.844509" transform="rotate(-0 40.55625 329.844509)">Oct 2023</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_28">
+      <path d="M 122.66346 318.781033 
+L 122.66346 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="122.66346" y="329.844509" transform="rotate(-0 122.66346 329.844509)">Apr 2024</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_30">
+      <path d="M 204.77067 318.781033 
+L 204.77067 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="204.77067" y="329.844509" transform="rotate(-0 204.77067 329.844509)">Oct 2024</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_32">
+      <path d="M 286.429206 318.781033 
+L 286.429206 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="286.429206" y="329.844509" transform="rotate(-0 286.429206 329.844509)">Apr 2025</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_34">
+      <path d="M 368.536416 318.781033 
+L 368.536416 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="368.536416" y="329.844509" transform="rotate(-0 368.536416 329.844509)">Oct 2025</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_36">
+      <path d="M 450.194953 318.781033 
+L 450.194953 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37"/>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="450.194953" y="329.844509" transform="rotate(-0 450.194953 329.844509)">Apr 2026</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_38">
+      <path d="M 532.302163 318.781033 
+L 532.302163 223.741033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39"/>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="532.302163" y="329.844509" transform="rotate(-0 532.302163 329.844509)">Oct 2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_3">
+     <g id="line2d_40">
+      <path d="M 40.55625 290.701033 
+L 542.75625 290.701033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41"/>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="37.05625" y="294.482771" transform="rotate(-0 37.05625 294.482771)">4.5%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_42">
+      <path d="M 40.55625 258.301033 
+L 542.75625 258.301033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_43"/>
+     <g id="text_22">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="37.05625" y="262.082771" transform="rotate(-0 37.05625 262.082771)">5.0%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_44">
+      <path d="M 40.55625 225.901033 
+L 542.75625 225.901033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_45"/>
+     <g id="text_23">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="37.05625" y="229.682771" transform="rotate(-0 37.05625 229.682771)">5.5%</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_46">
+    <path d="M 40.55625 228.061033 
+L 54.465122 236.701033 
+L 67.92532 245.341033 
+L 81.834192 247.501033 
+L 95.743063 249.661033 
+L 108.754588 253.981033 
+L 122.66346 264.781033 
+L 136.123658 273.421033 
+L 150.03253 284.221033 
+L 163.492728 286.381033 
+L 177.4016 288.541033 
+L 191.310471 295.021033 
+L 204.77067 295.021033 
+L 218.679541 295.021033 
+L 232.13974 290.701033 
+L 246.048611 290.701033 
+L 259.957483 295.021033 
+L 272.520335 299.341033 
+L 286.429206 303.661033 
+L 299.889405 303.661033 
+L 313.798276 301.501033 
+L 327.258475 301.501033 
+L 341.167346 305.821033 
+L 355.076218 305.821033 
+L 368.536416 305.821033 
+L 382.445288 307.981033 
+L 395.905486 314.461033 
+L 409.814358 312.301033 
+L 423.723229 310.141033 
+L 436.286081 305.821033 
+L 450.194953 301.501033 
+L 463.655151 295.021033 
+L 477.564023 292.861033 
+L 491.024221 297.181033 
+L 504.933093 301.501033 
+L 518.841964 297.181033 
+" clip-path="url(#pa078b1ff57)" style="fill: none; stroke: #eb6834; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 40.55625 318.781033 
+L 542.75625 318.781033 
+" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #52514e" x="40.55625" y="217.741033" transform="rotate(-0 40.55625 217.741033)">Job openings rate (nonfarm) (JTSJOR)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p76717f863e">
+   <rect x="40.55625" y="43.798633" width="502.2" height="45.6192"/>
+  </clipPath>
+  <clipPath id="pca16607264">
+   <rect x="40.55625" y="109.059433" width="502.2" height="95.04"/>
+  </clipPath>
+  <clipPath id="pa078b1ff57">
+   <rect x="40.55625" y="223.741033" width="502.2" height="95.04"/>
+  </clipPath>
+ </defs>
+</svg>
+</figure><div class='commentary'><p>Job openings remain stable, while wages have dropped over the past year, which is good for businesses. </p></div></section>
+
+    <section class="indicator-notes">
+      <h2>What each indicator means</h2>
+      <p class="hint">Note that the meaning of indicators depends on the context of the economic actor. For example, a rise in wages is good for consumers, but not necessarily for businesses.</p>
+      <ul>
+<li><strong>Core capital goods new orders</strong>: Manufacturers&#x27; New Orders: Nondefense Capital Goods Excluding Aircraft<br><span class='transforms'>Adjusted for inflation with price index PPIACO, in today&#x27;s prices.</span><br><span class='citations'>References: <a href='https://fred.stlouisfed.org/series/NEWORDER'>[1]</a>, <a href='https://fred.stlouisfed.org/series/PPIACO'>[2]</a></span></li>
+<li><strong>Manufacturing new orders, total</strong>: Manufacturers&#x27; New Orders: Total Manufacturing <br><span class='transforms'>Adjusted for inflation with price index PPIACO, in today&#x27;s prices.</span><br><span class='citations'>References: <a href='https://fred.stlouisfed.org/series/AMTMNO'>[3]</a>, <a href='https://fred.stlouisfed.org/series/PPIACO'>[2]</a></span></li>
+<li><strong>Inventories-to-sales ratio</strong>: Best early recession tell here: inventories rising into flat sales precedes production cuts.<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/ISRATIO'>[4]</a></span></li>
+<li><strong>Industrial production</strong>: Measures the real output of all relevant establishments located in the United States, regardless of their ownership<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/INDPRO'>[5]</a></span></li>
+<li><strong>Capacity utilization</strong>: Covers manufacturing, mining, and electric and gas utilities<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/TCU'>[6]</a></span></li>
+<li><strong>Employment Cost Index: Wages &amp; Salaries</strong>: Employment Cost Index: Wages and Salaries: Private Industry Workers<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/ECIWAG'>[7]</a></span></li>
+<li><strong>Job openings rate (Nonfarm)</strong>: Job Openings: Total Nonfarm<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/JTSJOR'>[8]</a></span></li>
+<li><strong>Hiring rate (Nonfarm)</strong>: Hires: Total Nonfarm<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/JTSHIR'>[9]</a></span></li>
+<li><strong>Quits rate (Nonfarm)</strong>: Quits: Total Nonfarm<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/JTSQUR'>[10]</a></span></li>
+<li><strong>Layoffs &amp; discharges: Total Nonfarm</strong>: Layoffs &amp; discharges: Total Nonfarm<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/JTSLDR'>[11]</a></span></li>
+<li><strong>Business applications (EINs)</strong>: Business Applications: Total for All North American Industries in the United States<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/BABATOTALSAUS'>[12]</a></span></li>
+<li><strong>Diesel price</strong>: Impacts businesses: freight, agriculture and construction rather than consumers.<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/GASDESW'>[13]</a></span></li>
+<li><strong>WTI crude oil</strong>: West Texas Intermediate crude oil spot price.<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/MCOILWTICO'>[14]</a></span></li>
+<li><strong>Global price of Copper</strong>: The best single commodity signal of global industrial demand<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/PCOPPUSDM'>[15]</a></span></li>
+<li><strong>PPI unprocessed goods for intermediate demand</strong>: Most upstream rung. Noisiest series in this bucket -- BLS one-month changes run to +/-6 to 14% (Apr 2020: -14.3%), since unprocessed commodities have no fabrication stage to damp them. Hence the smoothing.<br><span class='transforms'>Converted to the 12-month percent change; then smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/WPSID62'>[16]</a></span></li>
+<li><strong>PPI processed goods for intermediate demand</strong>: Midstream rung, and the input leg of the margin spread. Fabricated inputs outrunning output prices means firms are absorbing cost, which lands in earnings a quarter or two later.<br><span class='transforms'>Converted to the 12-month percent change; then smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/WPSID61'>[17]</a></span></li>
+<li><strong>PPI final demand</strong>: Headline business inflation. Prices received by domestic producers -- seller&#x27;s perspective, excludes imports, no sales tax.<br><span class='transforms'>Converted to the 12-month percent change; then smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/PPIFIS'>[18]</a></span></li>
+<li><strong>10-Year Treasury Yield Averaged Daily</strong>: Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis <br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/GS10'>[19]</a></span></li>
+<li><strong>Commercial &amp; industrial loans</strong>: Commercial &amp; industrial loans, all commercial banks.<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/BUSLOANS'>[20]</a></span></li>
+<li><strong>Nonfinancial corporate debt</strong>: Nonfinancial corporate debt<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/BCNSDODNS'>[21]</a></span></li>
+</ul>
+    </section>
+  </main>
+  <!-- Shared modal window, inserted into every page with indicator tables (placeholder chart_dialog): an indicator's
+     chart, opened by clicking its name (links of class chart-link); charts.js wires the links.
+     Placeholder: root, the path from the page to the site's root ("" or "../").
+     A link with data-detail="<chart>" and data-detail-label="<text>" shows a checkbox labelled <text> that switches
+     the chart to <chart> and back, e.g. a pillar's score alone or with its score items; data-detail-style places it
+     over the chart, below its legend. -->
+<dialog id="chart-dialog" class="chart-dialog" aria-label="Indicator chart">
+  <form method="dialog"><button class="chart-dialog-close" aria-label="Close">&times;</button></form>
+  <div class="chart-frame">
+    <img alt="">
+    <label class="chart-detail" hidden><input type="checkbox"> <span></span></label>
+  </div>
+</dialog>
+<script src="charts.js"></script>
+
+  <!-- Shared footer, inserted into every page. Placeholders: year, root (the path to the site's root). The full text is in licenses.html. -->
+<footer>
+  <p>
+    &copy; 2026 Bernard Fraenkel ·
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a> ·
+    Not investment advice ·
+    <a href="licenses.html">Licenses and data sources</a>
+  </p>
+</footer>
+
+</body>
+</html>

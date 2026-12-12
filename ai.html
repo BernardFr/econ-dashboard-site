@@ -1,0 +1,541 @@
+<!doctype html>
+<!--
+  One page per actor. Edit freely; publish.py fills in these placeholders:
+    actor_name, updated, nav, summary, table, content_blocks, baseline_window, bold_threshold, indicator_descriptions, chart_dialog, footer
+    The table's column-header tooltips come from column_help.toml.
+  A literal dollar sign must be written as two dollar signs.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Adoption Trends | Economic Indicators</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="tooltips.js" defer></script>
+</head>
+<body>
+  <nav><a href='index.html'>Home</a><a href='consumer.html'>Consumer</a><a href='business.html'>Business</a><a href='country.html'>Country</a><a href='financial.html'>Financial sector</a><a href='housing.html'>Housing</a><a href='commodities.html'>Commodities</a><a href='ai.html' aria-current='page'>AI Adoption Trends</a><a href='history.html'>History</a><a href='presidents.html'>Presidents</a><a href='score/index.html' class='site-switch'>Consumer Score</a></nav>
+  <main>
+    <h1>AI Adoption Trends</h1>
+    <p class="updated">Updated Dec 11, 2026 at 16:54 PST</p>
+      <p>Each indicator compares its most recently available value to that of the baseline period, Oct 2023–Oct 2024. Values are computed monthly.<br/>
+      On a case by case basis, some indicators may have additional adjustments: e.g. 3-month averaging for highly variable series, or normalization by inflation.</p>
+    <section class="summary">
+      <h2>Summary</h2>
+      <ul><li>Improving: 14</li><li>Worsening: 3</li><li>Neutral: 1</li></ul>
+    </section>
+
+    <p class="hint">Hover over or tap a dotted-underlined column header for its description.
+      Click an indicator to see its chart since the start of the baseline period, with a blue line at its end.</p>
+
+    <table><thead><tr><th><button type='button' class='info' popovertarget='col-help-0' style='anchor-name: --col-help-0'>Indicator</button><div id='col-help-0' class='tip' popover role='tooltip' style='position-anchor: --col-help-0'>The economic series being tracked. Its definition and any adjustments are described below the table.</div></th><th><button type='button' class='info' popovertarget='col-help-1' style='anchor-name: --col-help-1'>Baseline Value</button><div id='col-help-1' class='tip' popover role='tooltip' style='position-anchor: --col-help-1'>The indicator's average over the baseline period, Oct 2023–Oct 2024, after any adjustments.</div></th><th><button type='button' class='info' popovertarget='col-help-2' style='anchor-name: --col-help-2'>Current Value</button><div id='col-help-2' class='tip' popover role='tooltip' style='position-anchor: --col-help-2'>The indicator's average over the most recent months, after the same adjustments. When a series has no data yet for those months, its latest available value is used.</div></th><th><button type='button' class='info' popovertarget='col-help-3' style='anchor-name: --col-help-3'>Data Unit</button><div id='col-help-3' class='tip' popover role='tooltip' style='position-anchor: --col-help-3'>The unit the series is published in by its source, for example billions of dollars or an index level.</div></th><th><button type='button' class='info' popovertarget='col-help-4' style='anchor-name: --col-help-4'>Delta</button><div id='col-help-4' class='tip' popover role='tooltip' style='position-anchor: --col-help-4'>How far the indicator has moved from the baseline value to the current value.<br><br>Shaded <span class="swatch improved">green</span> when the indicator moved in its good direction and <span class="swatch worsened">red</span> when it moved the other way; neutral indicators and unchanged values are not shaded.<br><br>Bold when larger than 10 (in either direction) and measured in % or % pts, to flag the biggest moves.</div></th><th><button type='button' class='info' popovertarget='col-help-5' style='anchor-name: --col-help-5'>Unit - Delta</button><div id='col-help-5' class='tip' popover role='tooltip' style='position-anchor: --col-help-5'>How the Delta is measured: <strong>%</strong> is a percent change, used for levels, prices and indexes; <strong>% pts</strong> (percentage points) is a simple difference, used for series that are already rates, such as an unemployment rate; <strong>&Delta;</strong> is a simple difference in the series' own units, used for index readings where a percent change would mislead.</div></th><th><button type='button' class='info' popovertarget='col-help-6' style='anchor-name: --col-help-6'>Improves when</button><div id='col-help-6' class='tip' popover role='tooltip' style='position-anchor: --col-help-6'>Which way is good news: <strong>rising</strong> means a rise is an improvement, <strong>falling</strong> means a fall is an improvement, and <strong>neutral</strong> means the move is shown but not judged.</div></th></tr></thead><tbody>
+<tr><td><a class='chart-link' href='charts/ai_nvda.svg'>NVIDIA Stock Price</a></td><td class='num'>88.40</td><td class='num'>207.18</td><td>U.S. Dollars</td><td class='num' style='background: #C6EFCE; font-weight: bold'>134.37</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_wave_market_cap_SP500.svg'>Percentage of the S&amp;P 500 Market Capitalization that is AI-related stocks</a></td><td class='num'>31.52</td><td class='num'>37.24</td><td>%</td><td class='num' style='background: #C6EFCE'>5.72</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_wave_returns_SP500.svg'>Percentage of the S&amp;P 500 Returns that is AI-related stocks</a></td><td class='num'>42.99</td><td class='num'>45.43</td><td>%</td><td class='num' style='background: #C6EFCE'>2.44</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_sox_index.svg'>PHLX Semiconductor Index</a></td><td class='num'>4,632.10</td><td class='num'>11,267.08</td><td>Index</td><td class='num' style='background: #C6EFCE; font-weight: bold'>143.24</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_hyperscalers.svg'>Hyperscaler Stock Index</a></td><td class='num'>0.83</td><td class='num'>1.25</td><td>USD</td><td class='num' style='background: #C6EFCE; font-weight: bold'>49.52</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_tsmc.svg'>TSMC Stock Price</a></td><td class='num'>0.74</td><td class='num'>5.29</td><td>USD</td><td class='num' style='background: #C6EFCE; font-weight: bold'>612.02</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_builders_capex_to_cash_flow.svg'>Data center builders: capital expenditure as a percentage of operating cash flow</a></td><td class='num'>44.06</td><td class='num'>95.48</td><td>%</td><td class='num' style='font-weight: bold'>51.41</td><td>% pts</td><td>neutral</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_genai_adoption_nonwork.svg'>Generative AI adoption outside work, adults 18-64</a></td><td class='num'>32.09</td><td class='num'>49.49</td><td>Percent</td><td class='num' style='background: #C6EFCE; font-weight: bold'>17.40</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_paid_business_adoption_ramp.svg'>Businesses paying for AI tools (Ramp AI Index)</a></td><td class='num'>30.75</td><td class='num'>56.31</td><td>Percent of businesses</td><td class='num' style='background: #C6EFCE; font-weight: bold'>25.56</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_paid_adoption_small_business_ramp.svg'>Small businesses paying for AI tools (Ramp AI Index)</a></td><td class='num'>29.43</td><td class='num'>50.62</td><td>Percent of businesses</td><td class='num' style='background: #C6EFCE; font-weight: bold'>21.19</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_paid_adoption_health_care_ramp.svg'>Health care businesses paying for AI tools (Ramp AI Index)</a></td><td class='num'>17.63</td><td class='num'>43.10</td><td>Percent of businesses</td><td class='num' style='background: #C6EFCE; font-weight: bold'>25.47</td><td>% pts</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_power_construction.svg'>Construction spending: power</a></td><td class='num'>191,201.88</td><td class='num'>193,250.22</td><td>Millions of Dollars, Seasonally Adjusted Annual Rate</td><td class='num' style='background: #C6EFCE'>1.07</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_electricity_cpi.svg'>CPI, electricity</a></td><td class='num'>4.14</td><td class='num'>4.37</td><td>Index 1982-1984=100</td><td class='num' style='background: #FFC7CE'>0.23</td><td>% pts</td><td>falling</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_electrician_hourly_earnings.svg'>Real average hourly earnings: electrical contractors</a></td><td class='num'>42.06</td><td class='num'>43.54</td><td>Dollars per Hour</td><td class='num' style='background: #C6EFCE'>3.52</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_electrician_employment.svg'>Employment: electrical contractors</a></td><td class='num'>1,088.08</td><td class='num'>1,161.30</td><td>Thousands of Persons</td><td class='num' style='background: #C6EFCE'>6.73</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_construction_postings.svg'>Construction job postings (Indeed)</a></td><td class='num'>136.77</td><td class='num'>128.39</td><td>Index Feb, 1 2020=100</td><td class='num' style='background: #FFC7CE'>-6.12</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_electrical_engineering_postings.svg'>Electrical engineering job postings (Indeed)</a></td><td class='num'>137.10</td><td class='num'>152.21</td><td>Index Feb, 1 2020=100</td><td class='num' style='background: #C6EFCE; font-weight: bold'>11.03</td><td>%</td><td>rising</td></tr>
+<tr><td><a class='chart-link' href='charts/ai_hosting_employment.svg'>Employment: computing infrastructure, data processing and hosting</a></td><td class='num'>482.79</td><td class='num'>456.15</td><td>Thousands of Persons</td><td class='num' style='background: #FFC7CE'>-5.52</td><td>%</td><td>rising</td></tr>
+</tbody></table>
+
+    <section class='content-block'><h3>8 AI stocks represent more than 40% of S&amp;P 500</h3><figure class='chart'><svg role='img' aria-label='AI stocks in the S&amp;P 500' xmlns:xlink="http://www.w3.org/1999/xlink" width="554.460938pt" height="346.411892pt" viewBox="0 0 554.460938 346.411892" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 346.411892 
+L 554.460938 346.411892 
+L 554.460938 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 37.860938 59.003666 
+L 540.060938 59.003666 
+" clip-path="url(#pebf8628438)" style="fill: none; stroke: #52514e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 37.860938 66.606866 
+L 52.926938 66.606866 
+" clip-path="url(#pebf8628438)" style="fill: none; stroke: #2a78d6; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 37.860938 81.813266 
+L 52.926938 81.813266 
+" clip-path="url(#pebf8628438)" style="fill: none; stroke: #eb6834; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 37.860938 89.416466 
+L 540.060938 89.416466 
+" clip-path="url(#pebf8628438)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; fill: #52514e" transform="translate(37.860938 22.446875)">NVDA, AAPL, GOOG, MSFT, AMZN, META, AVGO, TSLA</text>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; fill: #52514e" transform="translate(37.860938 33.145117)">Market cap: close x shares outstanding; S&amp;P 500 cap: index x divisor</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="60.459938" y="54.09822" transform="rotate(-0 60.459938 54.09822)">Indicator</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="479.796938" y="54.09822" transform="rotate(-0 479.796938 54.09822)">Baseline</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="540.060938" y="54.09822" transform="rotate(-0 540.060938 54.09822)">Current</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="60.459938" y="69.304522" transform="rotate(-0 60.459938 69.304522)">AI stocks' share of S&amp;P 500 market cap</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="479.796938" y="69.30462" transform="rotate(-0 479.796938 69.30462)">31.5%</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_2">
+     <path d="M 513.064062 73.972588 
+L 540.060938 73.972588 
+Q 542.560938 73.972588 542.560938 71.472588 
+L 542.560938 61.741143 
+Q 542.560938 59.241143 540.060938 59.241143 
+L 513.064062 59.241143 
+Q 510.564062 59.241143 510.564062 61.741143 
+L 510.564062 71.472588 
+Q 510.564062 73.972588 513.064062 73.972588 
+z
+" style="fill: #c6efce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="540.060938" y="69.30462" transform="rotate(-0 540.060938 69.30462)">37.2%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #0b0b0b" x="60.459938" y="84.510922" transform="rotate(-0 60.459938 84.510922)">AI stocks' share of the S&amp;P 500's dollar gain since Oct 2023</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="479.796938" y="84.51102" transform="rotate(-0 479.796938 84.51102)">43.0%</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_3">
+     <path d="M 512.609375 89.178988 
+L 540.060938 89.178988 
+Q 542.560938 89.178988 542.560938 86.678988 
+L 542.560938 76.947543 
+Q 542.560938 74.447543 540.060938 74.447543 
+L 512.609375 74.447543 
+Q 510.109375 74.447543 510.109375 76.947543 
+L 510.109375 86.678988 
+Q 510.109375 89.178988 512.609375 89.178988 
+z
+" style="fill: #c6efce"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #0b0b0b" x="540.060938" y="84.51102" transform="rotate(-0 540.060938 84.51102)">45.4%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 37.860938 204.098066 
+L 540.060938 204.098066 
+L 540.060938 109.058066 
+L 37.860938 109.058066 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 193.187088 204.098066 
+L 193.187088 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #1a5fb4; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_6">
+      <path d="M 37.860937 204.098066 
+L 37.860937 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_8">
+      <path d="M 115.524013 204.098066 
+L 115.524013 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_10">
+      <path d="M 193.187088 204.098066 
+L 193.187088 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_12">
+      <path d="M 270.425775 204.098066 
+L 270.425775 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_14">
+      <path d="M 348.08885 204.098066 
+L 348.08885 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_16">
+      <path d="M 425.327537 204.098066 
+L 425.327537 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_18">
+      <path d="M 502.990612 204.098066 
+L 502.990612 109.058066 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_20">
+      <path d="M 37.860938 194.414232 
+L 540.060938 194.414232 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="34.360938" y="198.195971" transform="rotate(-0 34.360938 198.195971)">30%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_22">
+      <path d="M 37.860938 146.970748 
+L 540.060938 146.970748 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="34.360938" y="150.752486" transform="rotate(-0 34.360938 150.752486)">35%</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <path d="M 37.860937 199.778066 
+L 51.016978 193.386638 
+L 63.748629 196.940637 
+L 76.904669 195.326991 
+L 90.060709 188.355157 
+L 102.367973 188.754639 
+L 115.524013 185.417687 
+L 128.255664 176.794353 
+L 141.411704 158.243719 
+L 154.143356 148.98748 
+L 167.299396 170.340788 
+L 180.455436 171.381386 
+L 193.187088 165.949797 
+L 206.343128 161.726415 
+L 219.07478 142.286426 
+L 232.23082 141.151316 
+L 245.38686 153.953139 
+L 257.269735 167.565961 
+L 270.425775 175.666643 
+L 283.157426 161.952825 
+L 296.313466 151.929203 
+L 309.045118 142.998779 
+L 322.201158 130.988525 
+L 335.357198 124.357942 
+L 348.08885 119.854682 
+L 361.24489 114.962074 
+L 373.976542 116.804097 
+L 387.132582 124.358278 
+L 400.288622 133.453552 
+L 412.171497 136.509131 
+L 425.327537 125.99766 
+L 438.059188 113.378066 
+L 451.215228 133.866071 
+L 463.94688 133.584876 
+L 477.10292 129.726341 
+L 490.25896 122.302159 
+L 502.990612 120.413995 
+L 516.146652 134.409695 
+" clip-path="url(#p718b2f10b5)" style="fill: none; stroke: #2a78d6; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 37.860937 204.098066 
+L 540.060937 204.098066 
+" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #52514e" x="37.860938" y="103.058066" transform="rotate(-0 37.860938 103.058066)">AI stocks' share of S&amp;P 500 market cap</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 37.860938 318.779666 
+L 540.060938 318.779666 
+L 540.060938 223.739666 
+L 37.860938 223.739666 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 193.187088 318.779666 
+L 193.187088 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #1a5fb4; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_26">
+      <path d="M 37.860937 318.779666 
+L 37.860937 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="37.860937" y="329.843142" transform="rotate(-0 37.860937 329.843142)">Oct 2023</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_28">
+      <path d="M 115.524013 318.779666 
+L 115.524013 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="115.524013" y="329.843142" transform="rotate(-0 115.524013 329.843142)">Apr 2024</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_30">
+      <path d="M 193.187088 318.779666 
+L 193.187088 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="193.187088" y="329.843142" transform="rotate(-0 193.187088 329.843142)">Oct 2024</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_32">
+      <path d="M 270.425775 318.779666 
+L 270.425775 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="270.425775" y="329.843142" transform="rotate(-0 270.425775 329.843142)">Apr 2025</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_34">
+      <path d="M 348.08885 318.779666 
+L 348.08885 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="348.08885" y="329.843142" transform="rotate(-0 348.08885 329.843142)">Oct 2025</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_36">
+      <path d="M 425.327537 318.779666 
+L 425.327537 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37"/>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="425.327537" y="329.843142" transform="rotate(-0 425.327537 329.843142)">Apr 2026</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_38">
+      <path d="M 502.990612 318.779666 
+L 502.990612 223.739666 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39"/>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: middle; fill: #52514e" x="502.990612" y="329.843142" transform="rotate(-0 502.990612 329.843142)">Oct 2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_3">
+     <g id="line2d_40">
+      <path d="M 37.860938 284.871577 
+L 540.060938 284.871577 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41"/>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="34.360938" y="288.653315" transform="rotate(-0 34.360938 288.653315)">40%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_42">
+      <path d="M 37.860938 243.746785 
+L 540.060938 243.746785 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_43"/>
+     <g id="text_22">
+      <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: end; fill: #52514e" x="34.360938" y="247.528523" transform="rotate(-0 34.360938 247.528523)">50%</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_44">
+    <path d="M 51.016978 263.521689 
+L 63.748629 314.459666 
+L 76.904669 310.999731 
+L 90.060709 294.905462 
+L 102.367973 300.908833 
+L 115.524013 290.579448 
+L 128.255664 274.325982 
+L 141.411704 243.240927 
+L 154.143356 232.224564 
+L 167.299396 270.501579 
+L 180.455436 277.145038 
+L 193.187088 272.55725 
+L 206.343128 269.426377 
+L 219.07478 242.317508 
+L 232.23082 239.475944 
+L 245.38686 260.534651 
+L 257.269735 272.223949 
+L 270.425775 277.314851 
+L 283.157426 266.523022 
+L 296.313466 257.292363 
+L 309.045118 251.8827 
+L 322.201158 239.014354 
+L 335.357198 235.339666 
+L 348.08885 233.717223 
+L 361.24489 228.059666 
+L 373.976542 232.933491 
+L 387.132582 243.163272 
+L 400.288622 252.811983 
+L 412.171497 251.813226 
+L 425.327537 245.546907 
+L 438.059188 240.010379 
+L 451.215228 261.408735 
+L 463.94688 261.498614 
+L 477.10292 260.299973 
+L 490.25896 252.577596 
+L 502.990612 251.447239 
+L 516.146652 262.529705 
+" clip-path="url(#p08bd6dcda7)" style="fill: none; stroke: #eb6834; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 37.860937 318.779666 
+L 540.060937 318.779666 
+" style="fill: none; stroke: #e5e5e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #52514e" x="37.860938" y="217.739666" transform="rotate(-0 37.860938 217.739666)">AI stocks' share of the S&amp;P 500's dollar gain since Oct 2023</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pebf8628438">
+   <rect x="37.860938" y="43.797266" width="502.2" height="45.6192"/>
+  </clipPath>
+  <clipPath id="p718b2f10b5">
+   <rect x="37.860938" y="109.058066" width="502.2" height="95.04"/>
+  </clipPath>
+  <clipPath id="p08bd6dcda7">
+   <rect x="37.860938" y="223.739666" width="502.2" height="95.04"/>
+  </clipPath>
+ </defs>
+</svg>
+</figure><div class='commentary'><!-- Your commentary here, in Markdown. This line does not appear on the page. -->
+
+<p>8 AI-driven stocks represent almost 40% of the market capitalization of the S&amp;P 500, and almost 50% of the gains the index made since October 2024.</p>
+<p>The 8 stocks are: NVDA, AAPL, GOOG, MSFT,AMZN, META, AVGO, TSLA</p></div></section>
+
+    <section class="indicator-notes">
+      <h2>What each indicator means</h2>
+      <p class="hint">Note that the meaning of indicators depends on the context of the economic actor. For example, a rise in wages is good for consumers, but not necessarily for businesses.</p>
+      <ul>
+<li><strong>NVIDIA Stock Price</strong>: Sentiment gauge for a single company; read alongside ai_sox_index.<br><span class='citations'>Reference: <a href='https://finance.yahoo.com/quote/NVDA'>[1]</a></span></li>
+<li><strong>Percentage of the S&amp;P 500 Market Capitalization that is AI-related stocks</strong>: Percentage of the S&amp;P 500 Market Capitalization that is attributable to AI-related stocks<br><span class='transforms'>Converted to the combined market cap of NVDA, AAPL, GOOG, MSFT, AMZN, META, AVGO, TSLA as a percentage of the S&amp;P 500&#x27;s.</span><br><span class='citations'>References: <a href='https://finance.yahoo.com/quote/%5EGSPC'>[2]</a>, <a href='https://finance.yahoo.com/quote/NVDA'>[3]</a>, <a href='https://finance.yahoo.com/quote/AAPL'>[4]</a>, <a href='https://finance.yahoo.com/quote/GOOG'>[5]</a>, <a href='https://finance.yahoo.com/quote/MSFT'>[6]</a>, <a href='https://finance.yahoo.com/quote/AMZN'>[7]</a>, <a href='https://finance.yahoo.com/quote/META'>[8]</a>, <a href='https://finance.yahoo.com/quote/AVGO'>[9]</a>, <a href='https://finance.yahoo.com/quote/TSLA'>[10]</a></span></li>
+<li><strong>Percentage of the S&amp;P 500 Returns that is AI-related stocks</strong>: Percentage of the S&amp;P 500 Returns that is attributable to AI-related stocks<br><span class='transforms'>Converted to the dollar gain in the combined market cap of NVDA, AAPL, GOOG, MSFT, AMZN, META, AVGO, TSLA since baseline start, as a percentage of the S&amp;P 500&#x27;s gain.</span><br><span class='citations'>References: <a href='https://finance.yahoo.com/quote/%5EGSPC'>[2]</a>, <a href='https://finance.yahoo.com/quote/NVDA'>[3]</a>, <a href='https://finance.yahoo.com/quote/AAPL'>[4]</a>, <a href='https://finance.yahoo.com/quote/GOOG'>[5]</a>, <a href='https://finance.yahoo.com/quote/MSFT'>[6]</a>, <a href='https://finance.yahoo.com/quote/AMZN'>[7]</a>, <a href='https://finance.yahoo.com/quote/META'>[8]</a>, <a href='https://finance.yahoo.com/quote/AVGO'>[9]</a>, <a href='https://finance.yahoo.com/quote/TSLA'>[10]</a></span></li>
+<li><strong>PHLX Semiconductor Index</strong>: 30 largest U.S.-traded companies primarily involved in the design, distribution, manufacture, and sale of semiconductors.<br><span class='citations'>Reference: <a href='https://finance.yahoo.com/quote/%5ESOX'>[11]</a></span></li>
+<li><strong>Hyperscaler Stock Index</strong>: Equal-weighted index of the data center builders: Alphabet, Amazon, Microsoft, Meta and Oracle. Oracle is the most debt-financed of the group.<br><span class='transforms'>Averaged with AMZN, MSFT, META, ORCL into an equal-weighted index; each stock is scaled to its peak price in the baseline window.</span><br><span class='citations'>References: <a href='https://finance.yahoo.com/quote/GOOG'>[12]</a>, <a href='https://finance.yahoo.com/quote/AMZN'>[13]</a>, <a href='https://finance.yahoo.com/quote/MSFT'>[14]</a>, <a href='https://finance.yahoo.com/quote/META'>[15]</a>, <a href='https://finance.yahoo.com/quote/ORCL'>[16]</a></span></li>
+<li><strong>TSMC Stock Price</strong>: Chipmakers stock index composed of major chipmaking companies like TSMC. Daily stock prices in USD.<br><span class='transforms'>Averaged with 000660.KS, MU into an equal-weighted index; each stock is scaled to its peak price in the baseline window.</span><br><span class='citations'>References: <a href='https://finance.yahoo.com/quote/2330.TW'>[17]</a>, <a href='https://finance.yahoo.com/quote/000660.KS'>[18]</a>, <a href='https://finance.yahoo.com/quote/MU'>[19]</a></span></li>
+<li><strong>Data center builders: capital expenditure as a percentage of operating cash flow</strong>: Trailing four quarters. Near or above 100%, the build-out needs outside money: debt or less cash returned to shareholders. Excludes leases and other off-balance-sheet commitments. See St. Louis Fed, Nov 2026.<br><span class='transforms'>Summed with AMZN:PaymentsToAcquireProductiveAssets, MSFT:PaymentsToAcquirePropertyPlantAndEquipment, META:PaymentsToAcquirePropertyPlantAndEquipment, ORCL:PaymentsToAcquirePropertyPlantAndEquipment, then divided by the sum of GOOGL:NetCashProvidedByUsedInOperatingActivities, AMZN:NetCashProvidedByUsedInOperatingActivities, MSFT:NetCashProvidedByUsedInOperatingActivities, META:NetCashProvidedByUsedInOperatingActivities, ORCL:NetCashProvidedByUsedInOperatingActivities, each over the trailing 4 quarters, as a percentage.</span><br><span class='citations'>References: <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=GOOGL&amp;type=10-Q'>[20]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=AMZN&amp;type=10-Q'>[21]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=MSFT&amp;type=10-Q'>[22]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=META&amp;type=10-Q'>[23]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=ORCL&amp;type=10-Q'>[24]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=GOOGL&amp;type=10-Q'>[25]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=AMZN&amp;type=10-Q'>[26]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=MSFT&amp;type=10-Q'>[27]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=META&amp;type=10-Q'>[28]</a>, <a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=ORCL&amp;type=10-Q'>[29]</a></span></li>
+<li><strong>Generative AI adoption outside work, adults 18-64</strong>: Real-Time Population Survey GenAI Adoption Tracker. History from Aug 2024.<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/RPSGENAIUSAGESHARENONWORK'>[30]</a></span></li>
+<li><strong>Businesses paying for AI tools (Ramp AI Index)</strong>: Card and bill-pay data from Ramp customers, which skew tech-forward and VC-backed. Paid adoption only; reads well above Census by construction.<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/RAMPAIALL'>[31]</a></span></li>
+<li><strong>Small businesses paying for AI tools (Ramp AI Index)</strong>: Ramp AI Index for small businesses. Trails large businesses (RAMPAIENTERPRISE) by about 15 points: closing that gap shows AI spreading beyond early adopters. Same Ramp-customer skew as the overall index.<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/RAMPAISMB'>[32]</a></span></li>
+<li><strong>Health care businesses paying for AI tools (Ramp AI Index)</strong>: Ramp AI Index for health care and social assistance, the largest employment sector and a late adopter. Diffusion into lagging sectors says more than Information, already near saturation. Same Ramp-customer skew as the overall index.<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/RAMPAIHEALTHCARE'>[33]</a></span></li>
+<li><strong>Construction spending: power</strong>: Generation and grid build, the other physical bottleneck alongside data centers.<br><span class='transforms'>Adjusted for inflation with price index PPIACO, in today&#x27;s prices; then smoothed with a trailing 3-month average.</span><br><span class='citations'>References: <a href='https://fred.stlouisfed.org/series/TLPWRCONS'>[34]</a>, <a href='https://fred.stlouisfed.org/series/PPIACO'>[35]</a></span></li>
+<li><strong>CPI, electricity</strong>: Household cost side of the data center build.<br><span class='transforms'>Converted to the 12-month percent change.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/CUSR0000SEHF01'>[36]</a></span></li>
+<li><strong>Real average hourly earnings: electrical contractors</strong>: Industry (NAICS 23821), not occupation: occupational wages (OEWS) are annual. From the BLS API: FRED does not carry NAICS 238210 detail.<br><span class='transforms'>Adjusted for inflation with price index CPIAUCSL, in today&#x27;s prices.</span><br><span class='citations'>References: <a href='https://data.bls.gov/timeseries/CES2023821003'>[37]</a>, <a href='https://fred.stlouisfed.org/series/CPIAUCSL'>[38]</a></span></li>
+<li><strong>Employment: electrical contractors</strong>: Likely a better tightness signal than wages, which adjust slowly. From the BLS API: FRED does not carry NAICS 238210 detail.<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://data.bls.gov/timeseries/CES2023821001'>[39]</a></span></li>
+<li><strong>Construction job postings (Indeed)</strong>: Closest proxy for electrician openings: no occupation-level openings series exists. Indeed requires permission for republication.<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/IHLIDXUSTPCONS'>[40]</a></span></li>
+<li><strong>Electrical engineering job postings (Indeed)</strong>: Indeed requires permission for republication.<br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/IHLIDXUSTPELECENGI'>[41]</a></span></li>
+<li><strong>Employment: computing infrastructure, data processing and hosting</strong>: NAICS 518.<br><span class='transforms'>Smoothed with a trailing 3-month average.</span><br><span class='citations'>Reference: <a href='https://fred.stlouisfed.org/series/CES5051800001'>[42]</a></span></li>
+</ul>
+    </section>
+  </main>
+  <!-- Shared modal window, inserted into every page with indicator tables (placeholder chart_dialog): an indicator's
+     chart, opened by clicking its name (links of class chart-link); charts.js wires the links.
+     Placeholder: root, the path from the page to the site's root ("" or "../").
+     A link with data-detail="<chart>" and data-detail-label="<text>" shows a checkbox labelled <text> that switches
+     the chart to <chart> and back, e.g. a pillar's score alone or with its score items; data-detail-style places it
+     over the chart, below its legend. -->
+<dialog id="chart-dialog" class="chart-dialog" aria-label="Indicator chart">
+  <form method="dialog"><button class="chart-dialog-close" aria-label="Close">&times;</button></form>
+  <div class="chart-frame">
+    <img alt="">
+    <label class="chart-detail" hidden><input type="checkbox"> <span></span></label>
+  </div>
+</dialog>
+<script src="charts.js"></script>
+
+  <!-- Shared footer, inserted into every page. Placeholders: year, root (the path to the site's root). The full text is in licenses.html. -->
+<footer>
+  <p>
+    &copy; 2026 Bernard Fraenkel ·
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a> ·
+    Not investment advice ·
+    <a href="licenses.html">Licenses and data sources</a>
+  </p>
+</footer>
+
+</body>
+</html>
